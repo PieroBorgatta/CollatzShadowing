@@ -30,7 +30,9 @@ research experiments, unpublished manuscript files or standalone prototypes.
 The June 2026 standalone base was commit `cfd5b20`; the manifest and Git
 history identify the exact full source revisions. The v7 synchronization
 adds the post-v6 finite arithmetic library and the explicit accelerated-map
-singularity correction.
+singularity correction. The v8 synchronization (2 December 2026) adds the
+29 `LogFloor` modules and refreshes the status file; the earlier modules
+are unchanged.
 
 ## License scope
 
@@ -57,6 +59,14 @@ The [proof/configuration identity](verification/source_identity.json)
 binds the 96 Lean, audit and Lake configuration files used for that
 build. A later release commit may refresh documentation and its pinned
 links without changing those verified proof/configuration bytes.
+
+For the v8 synchronization no separate standalone build was run. The
+exported Lean files are byte-for-byte copies of the canonical sources
+(`SOURCE_MANIFEST.json`), which were built from an empty project build
+directory in the canonical checkout (3472 jobs) and audited there; the log
+and the axiom audit are in the canonical repository under
+`notes/v8_release_2026-12-02/verification/`. The `verification/` receipts
+in this repository remain those of the v7 standalone build.
 
 The audits have a stated root scope. They are not claims that every
 historical declaration has a native-free trusted base: nine legacy finite

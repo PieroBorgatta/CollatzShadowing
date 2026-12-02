@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "snapshot": "v7 standalone library",
+  "snapshot": "v8 standalone library",
   "canonical_repository": "https://github.com/PieroBorgatta/Collatz",
-  "canonical_commit": "3964420b32db9318e7271343f7bed39e26a3a8b8",
+  "canonical_commit": "8915ab903e48efe79fedb71289980abf01ee04a3",
   "canonical_proof_files_clean": true,
   "canonical_uncommitted_exported_documents": [],
   "license": "CC-BY-4.0",
   "historical_license_notice": "LICENSE-MIT preserves the earlier MIT grant; it is not revoked.",
-  "library_lean_modules": 89,
+  "library_lean_modules": 118,
   "standalone_prototypes_included": false,
   "files": [
     {
@@ -451,6 +451,238 @@
       "transformation": "byte-for-byte copy"
     },
     {
+      "source": "lean/CollatzShadowing/LogFloor/BoundedSufficiency.lean",
+      "path": "CollatzShadowing/LogFloor/BoundedSufficiency.lean",
+      "source_sha256": "9845579877ddfbec6d51b26b0fa111f22ccaec55d2c46f5c21d541c453ee0130",
+      "sha256": "9845579877ddfbec6d51b26b0fa111f22ccaec55d2c46f5c21d541c453ee0130",
+      "bytes": 5480,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/CertifiedGap.lean",
+      "path": "CollatzShadowing/LogFloor/CertifiedGap.lean",
+      "source_sha256": "6135f346954637562d37688c6555a287a9f13314c19d5d65546113b155dd31d3",
+      "sha256": "6135f346954637562d37688c6555a287a9f13314c19d5d65546113b155dd31d3",
+      "bytes": 1904,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Complements.lean",
+      "path": "CollatzShadowing/LogFloor/Complements.lean",
+      "source_sha256": "97fd983138864e09505b4c167f83e4f08be26b6cd089362b60d73043b9f1ed9a",
+      "sha256": "97fd983138864e09505b4c167f83e4f08be26b6cd089362b60d73043b9f1ed9a",
+      "bytes": 9051,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/CriticalBound.lean",
+      "path": "CollatzShadowing/LogFloor/CriticalBound.lean",
+      "source_sha256": "28e91696f06366695e2bef26523a840458ad072493fffc9b38996cbcf05e06b1",
+      "sha256": "28e91696f06366695e2bef26523a840458ad072493fffc9b38996cbcf05e06b1",
+      "bytes": 9144,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/CriticalGridInitialization.lean",
+      "path": "CollatzShadowing/LogFloor/CriticalGridInitialization.lean",
+      "source_sha256": "e8dd466d2bcd0d5a57f367ecca778fac54760497911ed36d061ffb50a404272e",
+      "sha256": "e8dd466d2bcd0d5a57f367ecca778fac54760497911ed36d061ffb50a404272e",
+      "bytes": 4486,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/CriticalTreeGridData.lean",
+      "path": "CollatzShadowing/LogFloor/CriticalTreeGridData.lean",
+      "source_sha256": "9f363a573fda71033183c10b1f33513ceac011bd4ce2d2b8f45907b02349b38d",
+      "sha256": "9f363a573fda71033183c10b1f33513ceac011bd4ce2d2b8f45907b02349b38d",
+      "bytes": 488311,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GapCertificate.lean",
+      "path": "CollatzShadowing/LogFloor/GapCertificate.lean",
+      "source_sha256": "fd4bdeb2c08027af55897d77d47a0fc794eae13825fa3110aed03ff50513ca74",
+      "sha256": "fd4bdeb2c08027af55897d77d47a0fc794eae13825fa3110aed03ff50513ca74",
+      "bytes": 6530,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GapPotential.lean",
+      "path": "CollatzShadowing/LogFloor/GapPotential.lean",
+      "source_sha256": "e74a8fbcaba0d12aee16e68291ac02539b74bfaebad066b6fc3d65aa0534849f",
+      "sha256": "e74a8fbcaba0d12aee16e68291ac02539b74bfaebad066b6fc3d65aa0534849f",
+      "bytes": 4233,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GapReflectedData.lean",
+      "path": "CollatzShadowing/LogFloor/GapReflectedData.lean",
+      "source_sha256": "694bf8985c6587e4f4c9e9d87f033d817fb42603b4638de169548a0dc2ccb155",
+      "sha256": "694bf8985c6587e4f4c9e9d87f033d817fb42603b4638de169548a0dc2ccb155",
+      "bytes": 40723,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GapTransfer.lean",
+      "path": "CollatzShadowing/LogFloor/GapTransfer.lean",
+      "source_sha256": "3bede228288b6aff3c940e9b930364497510e4947b2b0c37ee09f38542d7be8e",
+      "sha256": "3bede228288b6aff3c940e9b930364497510e4947b2b0c37ee09f38542d7be8e",
+      "bytes": 4002,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Green.lean",
+      "path": "CollatzShadowing/LogFloor/Green.lean",
+      "source_sha256": "10d09559bce4d7526374d31ed9e1659481cda7ffb944768f274be72076288526",
+      "sha256": "10d09559bce4d7526374d31ed9e1659481cda7ffb944768f274be72076288526",
+      "bytes": 26431,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GreenBounds.lean",
+      "path": "CollatzShadowing/LogFloor/GreenBounds.lean",
+      "source_sha256": "9cd303f373e23debd057ab2d44842c53957a90bd3187ce5a6d552b830a96347a",
+      "sha256": "9cd303f373e23debd057ab2d44842c53957a90bd3187ce5a6d552b830a96347a",
+      "bytes": 11620,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GreenDecay.lean",
+      "path": "CollatzShadowing/LogFloor/GreenDecay.lean",
+      "source_sha256": "2cb0b3756b01ee7e7c5cf17929ecff234a3abda1213c1a6d52d7b7a0b54fb212",
+      "sha256": "2cb0b3756b01ee7e7c5cf17929ecff234a3abda1213c1a6d52d7b7a0b54fb212",
+      "bytes": 15343,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GreenPaths.lean",
+      "path": "CollatzShadowing/LogFloor/GreenPaths.lean",
+      "source_sha256": "c3d53049fa871a1d185c336bc64d134ea8b06c18770769d6e607a1f2e328d26e",
+      "sha256": "c3d53049fa871a1d185c336bc64d134ea8b06c18770769d6e607a1f2e328d26e",
+      "bytes": 9447,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GreenPower.lean",
+      "path": "CollatzShadowing/LogFloor/GreenPower.lean",
+      "source_sha256": "a9e50b56c71979619b0575e697d3e5ae735ba3f2c18c71a47a54057318ee8b80",
+      "sha256": "a9e50b56c71979619b0575e697d3e5ae735ba3f2c18c71a47a54057318ee8b80",
+      "bytes": 11136,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/GridTransfer.lean",
+      "path": "CollatzShadowing/LogFloor/GridTransfer.lean",
+      "source_sha256": "56c313a61d3eeaae6e1b5ae014473a0551896e93e683dcd697c869baea519f9a",
+      "sha256": "56c313a61d3eeaae6e1b5ae014473a0551896e93e683dcd697c869baea519f9a",
+      "bytes": 6950,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/LogNecessity.lean",
+      "path": "CollatzShadowing/LogFloor/LogNecessity.lean",
+      "source_sha256": "1becb1cae9e068e61641dc131b12e5b548b7b8ddbb409f5763fd59e2af369bbe",
+      "sha256": "1becb1cae9e068e61641dc131b12e5b548b7b8ddbb409f5763fd59e2af369bbe",
+      "bytes": 10477,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Main.lean",
+      "path": "CollatzShadowing/LogFloor/Main.lean",
+      "source_sha256": "03c441f31d2397f7cb0c5e170596eb1262ce57411b69ab804b17c8199545eab6",
+      "sha256": "03c441f31d2397f7cb0c5e170596eb1262ce57411b69ab804b17c8199545eab6",
+      "bytes": 4133,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Necessity.lean",
+      "path": "CollatzShadowing/LogFloor/Necessity.lean",
+      "source_sha256": "ffda7cc37a63c78b6e709f7dac09baf399c08ba5f214a332a4a54f44678a7126",
+      "sha256": "ffda7cc37a63c78b6e709f7dac09baf399c08ba5f214a332a4a54f44678a7126",
+      "bytes": 13260,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Operator.lean",
+      "path": "CollatzShadowing/LogFloor/Operator.lean",
+      "source_sha256": "f15ed0cc471be53d4a06afad1460a49f62f5edd7c1542c74b5165bcdf69b616a",
+      "sha256": "f15ed0cc471be53d4a06afad1460a49f62f5edd7c1542c74b5165bcdf69b616a",
+      "bytes": 2616,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/PortalExponents.lean",
+      "path": "CollatzShadowing/LogFloor/PortalExponents.lean",
+      "source_sha256": "b9f174c90c7d1572ba06bc34987b522a206e039a6d178f19bf42dea3550d79b4",
+      "sha256": "b9f174c90c7d1572ba06bc34987b522a206e039a6d178f19bf42dea3550d79b4",
+      "bytes": 4929,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/ReflectedFinite.lean",
+      "path": "CollatzShadowing/LogFloor/ReflectedFinite.lean",
+      "source_sha256": "b813d885f27acc0a4111db146361b4065d486626d92f150fc185e676f03e3fc2",
+      "sha256": "b813d885f27acc0a4111db146361b4065d486626d92f150fc185e676f03e3fc2",
+      "bytes": 14507,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/ReflectedRepresentatives.lean",
+      "path": "CollatzShadowing/LogFloor/ReflectedRepresentatives.lean",
+      "source_sha256": "248250d747d31e20f464b50b0aa1d19ace8e0a766ef3c3e5f39a6e3c2132b17e",
+      "sha256": "248250d747d31e20f464b50b0aa1d19ace8e0a766ef3c3e5f39a6e3c2132b17e",
+      "bytes": 7185,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/ReflectedRows.lean",
+      "path": "CollatzShadowing/LogFloor/ReflectedRows.lean",
+      "source_sha256": "5987e2a5067f85fb340a09240d947a0eeab17b0fe2b41b52abe799b04dacf497",
+      "sha256": "5987e2a5067f85fb340a09240d947a0eeab17b0fe2b41b52abe799b04dacf497",
+      "bytes": 5286,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/ReflectedTailBound.lean",
+      "path": "CollatzShadowing/LogFloor/ReflectedTailBound.lean",
+      "source_sha256": "504fdbcc86cf0e565a8b737f6c7c1998c2bfcb9c947865dbc73aa0e9d407384f",
+      "sha256": "504fdbcc86cf0e565a8b737f6c7c1998c2bfcb9c947865dbc73aa0e9d407384f",
+      "bytes": 9017,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/RowMaximum.lean",
+      "path": "CollatzShadowing/LogFloor/RowMaximum.lean",
+      "source_sha256": "b89413f0330d76e1b4048eba5d4964e76d84756a68dfec49191213c25d50ed77",
+      "sha256": "b89413f0330d76e1b4048eba5d4964e76d84756a68dfec49191213c25d50ed77",
+      "bytes": 18057,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Rows.lean",
+      "path": "CollatzShadowing/LogFloor/Rows.lean",
+      "source_sha256": "2815ba6a1f001d40c4ca7108b4b4e873b298d20a97078947fd9993b01fb010ab",
+      "sha256": "2815ba6a1f001d40c4ca7108b4b4e873b298d20a97078947fd9993b01fb010ab",
+      "bytes": 5903,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/SparseGrid.lean",
+      "path": "CollatzShadowing/LogFloor/SparseGrid.lean",
+      "source_sha256": "dc84aead3c2eec6b360d6aa25b932e2221a197da63c161cd04b3348aba344eb9",
+      "sha256": "dc84aead3c2eec6b360d6aa25b932e2221a197da63c161cd04b3348aba344eb9",
+      "bytes": 2227,
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "lean/CollatzShadowing/LogFloor/Tail.lean",
+      "path": "CollatzShadowing/LogFloor/Tail.lean",
+      "source_sha256": "a05470d1e922e5277290fe9f62df1cf64e1c92db783c9c71d4beb0a1f6dc34a5",
+      "sha256": "a05470d1e922e5277290fe9f62df1cf64e1c92db783c9c71d4beb0a1f6dc34a5",
+      "bytes": 13419,
+      "transformation": "byte-for-byte copy"
+    },
+    {
       "source": "lean/CollatzShadowing/MarkedSection.lean",
       "path": "CollatzShadowing/MarkedSection.lean",
       "source_sha256": "a506a8fb2fd989ad404f5d76c953879bb100794ba42d2ba52b165ced48beb224",
@@ -654,7 +886,7 @@
       "source": "lean/CollatzShadowing/THEOREM_INDEX.md",
       "path": "CollatzShadowing/THEOREM_INDEX.md",
       "source_sha256": "70f1433013a983c519d7b828f542f0d4e62c8c2584d80831cdba14a129e6997d",
-      "sha256": "feadd834d355d619526d4871adb0f96733caa3b2fd6d8771df77949bb2d3dc38",
+      "sha256": "2bb6ab85d87722858cc9de433c6d886519d5119cc2f8de30c45e1fa6d231e595",
       "bytes": 38113,
       "transformation": "external documentation links pinned to canonical commit"
     },
@@ -765,9 +997,9 @@
     {
       "source": "lean/STATUS.md",
       "path": "STATUS.md",
-      "source_sha256": "ac0579961c8f3c0bc16f82892d2a23187653a21254f5efef000c69e52b131eb5",
-      "sha256": "db53db6b477a184358da513b37763cd748810f170a02f8a336a1854455070266",
-      "bytes": 35460,
+      "source_sha256": "4f1e4aaa2f354e259d462fe7ec9682ea3de64fbdc85ce130540bfca1ddf7ced8",
+      "sha256": "18c582f985dfbcc4e657c4f83be7d77f24f63dfbfe92d1d5ac8b2345d31e14e0",
+      "bytes": 36824,
       "transformation": "external documentation links pinned to canonical commit"
     },
     {

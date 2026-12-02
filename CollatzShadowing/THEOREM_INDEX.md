@@ -19,7 +19,7 @@ statements: no kernel lower bound, asymptotic recoding theorem or Collatz
 conclusion is imported. Catalogue parameter bounds are existential. A
 truncated collision defect is an upper bound on the complete defect; lower
 allocations are certificates only when they extend to the full law.
-See the [integration receipt](https://github.com/PieroBorgatta/Collatz/blob/3964420b32db9318e7271343f7bed39e26a3a8b8/notes/research_sprint_2026-11-15_three_hours/verification/integration_receipt.json).
+See the [integration receipt](https://github.com/PieroBorgatta/Collatz/blob/8915ab903e48efe79fedb71289980abf01ee04a3/notes/research_sprint_2026-11-15_three_hours/verification/integration_receipt.json).
 
 ### `FiniteHorizonBudget.lean`
 
@@ -68,7 +68,7 @@ reciprocal budget and its first-arrival height application. The seven modules
 have passed the full build and a strict transitive audit of all 136 compiled
 declarations, including encoded-private helpers. Relative mass, Evertse's
 asymptotic application and external density identities are not imported. See
-the [integration receipt](https://github.com/PieroBorgatta/Collatz/blob/3964420b32db9318e7271343f7bed39e26a3a8b8/notes/research_sprint_2026-11-15/verification/integration_receipt.json).
+the [integration receipt](https://github.com/PieroBorgatta/Collatz/blob/8915ab903e48efe79fedb71289980abf01ee04a3/notes/research_sprint_2026-11-15/verification/integration_receipt.json).
 
 ### `OrbitReciprocal.lean`
 
@@ -151,7 +151,7 @@ the [integration receipt](https://github.com/PieroBorgatta/Collatz/blob/3964420b
 
 ## 13 November 2026 integration
 
-These 69 public declarations were integrated on 13 November. At that date the numerical finite-orbit sparsity and height bounds were paper deductions; the 15 November modules above now supply the explicit universal result. `FiniteOrbitTransfer` itself still supplies only the finite adapter. See the [sprint report](https://github.com/PieroBorgatta/Collatz/blob/3964420b32db9318e7271343f7bed39e26a3a8b8/notes/research_sprint_2026-11-13/REPORT_IT.md).
+These 69 public declarations were integrated on 13 November. At that date the numerical finite-orbit sparsity and height bounds were paper deductions; the 15 November modules above now supply the explicit universal result. `FiniteOrbitTransfer` itself still supplies only the finite adapter. See the [sprint report](https://github.com/PieroBorgatta/Collatz/blob/8915ab903e48efe79fedb71289980abf01ee04a3/notes/research_sprint_2026-11-13/REPORT_IT.md).
 
 ### `RootPoolBudget.lean`
 
@@ -542,7 +542,7 @@ not supply a global Collatz termination rank.
 
 The declarations below share the namespace `CollatzShadowing.TowerParameter`.
 They concern finite words with a variable positive parameter, not one infinite
-positive orbit. See the [transport report](https://github.com/PieroBorgatta/Collatz/blob/3964420b32db9318e7271343f7bed39e26a3a8b8/notes/post_v6_transport_2026-09-24/RESULTS_IT.md).
+positive orbit. See the [transport report](https://github.com/PieroBorgatta/Collatz/blob/8915ab903e48efe79fedb71289980abf01ee04a3/notes/post_v6_transport_2026-09-24/RESULTS_IT.md).
 
 ### `TowerParameter.lean`
 
@@ -625,7 +625,7 @@ Verified by Lean; emitted by `../../scripts/phantom_taxonomy/` generators.
 - `A0ReturnBranches` — generated A0 return-branch data.
 
 These contribute the bulk of the line/declaration count but are **generated**,
-not hand-authored. See [`../../notes/PROJECT_STATISTICS.md`](https://github.com/PieroBorgatta/Collatz/blob/3964420b32db9318e7271343f7bed39e26a3a8b8/notes/PROJECT_STATISTICS.md)
+not hand-authored. See [`../../notes/PROJECT_STATISTICS.md`](https://github.com/PieroBorgatta/Collatz/blob/8915ab903e48efe79fedb71289980abf01ee04a3/notes/PROJECT_STATISTICS.md)
 for the hand-written vs generated split.
 
 ### `SignedTransport.lean`

@@ -95,7 +95,7 @@ def export(source: Path) -> None:
         })
     manifest = {
         "schema": 1,
-        "snapshot": "v7 standalone library",
+        "snapshot": "v8 standalone library",
         "canonical_repository": REPOSITORY,
         "canonical_commit": commit,
         "canonical_proof_files_clean": True,

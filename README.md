@@ -1,7 +1,7 @@
 # CollatzShadowing
 
 A standalone Lean 4 + Mathlib library for finite arithmetic in the
-*Phantom Orbit Shadowing* research program. This v7 standalone snapshot
+*Phantom Orbit Shadowing* research program. This v8 standalone snapshot
 synchronizes the verified library from the canonical
 [Collatz repository](https://github.com/PieroBorgatta/Collatz).
 
@@ -12,12 +12,19 @@ exclusion remain open. Conditional theorems retain their hypotheses.
 ## Snapshot and scope
 
 - Lean **4.29.1** and Mathlib **4.29.1**, pinned without a toolchain change.
-- **90 library Lean files**, including the entrypoint and 26 generated
-  finite-certificate modules. The exact exported files and SHA-256 hashes
+- **119 library Lean files**, including the entrypoint, 26 generated
+  finite-certificate modules and the 29 modules of
+  `CollatzShadowing/LogFloor/` added in v8. The exact exported files and SHA-256 hashes
   are in [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json).
 - Exact shadowing, cylinder and precision results; finite operator
   certificates; first-arrival, reciprocal and occupation budgets; finite
   bounded-slope catalogues and conditional transport interfaces.
+- `LogFloor/`: a critical logarithmic criterion for weights on the integer
+  inverse graph of the Syracuse map (`critical_log_floor_iff`,
+  `critical_log_floor_decay_iff`), its numerical certificate and complements.
+  These modules are not imported by the entrypoint; build them with
+  `lake build CollatzShadowing.LogFloor.Complements` (the numerical grid
+  module takes several minutes). They concern weights, not individual orbits.
 - The accelerated 2-adic map's singularity at `-1/3` is treated explicitly.
   No global continuity claim from the historical v4 paper is retained.
 - Paper-only paired-path constructions, external analytic projects and
@@ -84,9 +91,10 @@ research repository. Zenodo concept DOI, covering all published versions:
 The previously published v6 is
 [10.5281/zenodo.22936057](https://doi.org/10.5281/zenodo.22936057).
 
-The v7 manuscript and supplementary source archive are published at
-[10.5281/zenodo.24284425](https://doi.org/10.5281/zenodo.24284425),
-version **7.0.0**.
+The v8 manuscript and supplementary source archive are published at
+[10.5281/zenodo.24752680](https://doi.org/10.5281/zenodo.24752680),
+version **8.0.0**. The previous v7 is
+[10.5281/zenodo.24284425](https://doi.org/10.5281/zenodo.24284425).
 
 The repository remains public. Development may be committed locally, but
 public pushes are reserved for completed, reviewed research or release
